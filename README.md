@@ -1,7 +1,7 @@
 # Footwear Sales & Pricing Analysis
 
 ## Demo Link
-- Interactive Notebook / Dashboard: *(Add your Google Colab or GitHub Pages link here)*
+- Code / Script: [analysis.py](https://github.com/zark6666/HomeWork/blob/main/analysis.py)
 
 ## Table of Contents
 - [Business Understanding](#business-understanding)
